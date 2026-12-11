@@ -25,7 +25,7 @@ body{background:#061a30;color:#f8fbff}
 .btn:hover{background:#15aeb1}.btn.secondary{background:transparent;color:#ffd52b!important;border-color:rgba(255,213,43,.55)}
 .section{border-top:1px solid rgba(255,255,255,.075)}.section.soft,.section.sage{background:radial-gradient(ellipse at 90% 20%,rgba(149,96,223,.12),transparent 34%),radial-gradient(ellipse at 0% 80%,rgba(25,197,200,.10),transparent 35%)}
 .section-head p,.panel p,.feature p,.step p,.included-note,.bullet-list,.fit-card ul{color:#c5d1de}
-.panel,.feature,.step,.account-card,.fit-card{background:linear-gradient(145deg,rgba(16,47,77,.96),rgba(7,29,51,.96));border-color:rgba(190,215,238,.18);box-shadow:0 12px 34px rgba(0,0,0,.14)}
+.panel,.feature,.step,.account-card,.fit-card{background:linear-gradient(145deg,rgba(16,47,77,.96),rgba(7,29,51,.96));border-color:rgba(oh 190,215,238,.18);box-shadow:0 12px 34px rgba(0,0,0,.14)}
 .panel h3,.feature h3,.step h3,.account-card h3,.fit-card h3{color:#f8fbff}
 .mini-mark{color:#ffd52b}.number{background:#ffd52b;color:#061a30}
 .quote-card{background:radial-gradient(ellipse at 85% 15%,rgba(242,166,199,.14),transparent 34%),linear-gradient(145deg,#102f4d,#09233b);border-color:rgba(242,166,199,.4)}
